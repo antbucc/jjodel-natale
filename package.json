@@ -1,0 +1,19 @@
+{
+  "name": "jjodel-natale",
+  "version": "1.0.0",
+  "description": "Natale con Jjodel: mini-giochi di auguri sulla metamodellazione, con classifica",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4"
+  }
+}
